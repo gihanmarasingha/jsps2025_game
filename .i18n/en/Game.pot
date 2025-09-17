@@ -108,6 +108,10 @@ msgid "`mul_right_inv (a : G)` is the proof that `a * a⁻¹ = 1`.\n"
 "This is right inverse property"
 msgstr ""
 
+#: Game
+msgid "JSPS Day 2025 Lean Game Example"
+msgstr ""
+
 #: Game.Levels.Basics.L01_unique_identity
 msgid "`eq_one_of_self_mul_eq (b : G) h` is the proof of `b = 1` if `h` is the hypothesis\n"
 "`h :  ∀ (a : G), b * a = a`.\n"
@@ -211,10 +215,6 @@ msgid "# Welcome to this Lean example\n"
 "This simple Lean game example explores ideas in group theory.\n"
 "\n"
 "Please click the larger blue disc on the right of this pane to start."
-msgstr ""
-
-#: Game
-msgid "LMS Education Day Lean Game Example"
 msgstr ""
 
 #: Game.Levels.GroupDefinition.L02_one_mul

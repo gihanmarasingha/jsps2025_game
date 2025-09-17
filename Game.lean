@@ -4,7 +4,7 @@ import GameServer.Commands
 import Game.Levels.GroupDefinition
 import Game.Levels.Basics
 
-Title "LMS Education Day Lean Game Example"
+Title "JSPS Day 2025 Lean Game Example"
 
 Introduction "
 # Welcome to this Lean example
