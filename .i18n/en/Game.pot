@@ -1,77 +1,333 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.22.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-29\n"
+"POT-Creation-Date: 2025-09-17\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: en\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit"
 
-#: GameServer.RpcHandlers
-msgid "level completed with warnings… 🎭"
+#: Game.Levels.GroupDefinition.L04_mul_left_inv
+msgid "`mul_left_inv` is a proof that `a⁻¹ * a = 1`"
 msgstr ""
 
-#: Game.Levels.DemoWorld.L01_HelloWorld
-msgid "Hello World"
-msgstr ""
-
-#: Game
-msgid "This text appears on the starting page where one selects the world/level to play.\n"
-"You can use **markdown**."
-msgstr ""
-
-#: GameServer.RpcHandlers
-msgid "level completed! 🎉"
-msgstr ""
-
-#: Game
-msgid "Hello World Game"
+#: Game.Levels.Basics.L01_unique_identity
+msgid "We'll show that the identity is unique. That is, we'll prove:\n"
+"\n"
+"**Theorem** Suppose $b$ is an element of $G$ such that $b * a = a$,\n"
+"for every $a$ in $G$. Then $b = 1$.\n"
+"\n"
+"We'll use the following 'traditional' mathematics proof as a template.\n"
+"\n"
+"**Proof**\n"
+"$$\n"
+"\\begin{align*}\n"
+"b & = b * 1 && [\\text{by identity property}] \\\\\n"
+"  & = 1.     && [\\text{by the hypothesis}]\n"
+"\\end{align*}\n"
+"$$\n"
+"\n"
+"You'll work on the entire proof file in this level, rather than writing a proof\n"
+"a line-at-a-time. In the pane on the right, replace each `sorry` with an appropriate\n"
+"rewrite.\n"
+"\n"
+"*Note* to rewrite with the hypothesis `h`, use `rw [h]`."
 msgstr ""
 
 #: GameServer.RpcHandlers
 msgid "intermediate goal solved! 🎉"
 msgstr ""
 
-#: Game
-msgid "You should use this game as a template for your own game and add your own levels."
+#: Game.Levels.Basics.L03_mul_right_inv
+msgid "Right inverse"
 msgstr ""
 
-#: Game
-msgid "Here you can put additional information about the game. It is accessible\n"
-"from the starting through the drop-down menu.\n"
+#: Game.Levels.Basics.L02_inv_inv
+msgid "In this level, you'll use a `calc` proof to show $(a^{-1})^{-1} = a$, for every\n"
+"$a$ in a group $G$.\n"
 "\n"
-"For example: Game version, Credits, Link to Github and Zulip, etc.\n"
+"**Remember** enter `\\-1` to produce `⁻¹`.\n"
 "\n"
-"Use **markdown**."
+"You will need to add more lines of the calculation. Each line should take the form\n"
+"`_ = expr := by rw [fact]`, where `fact` is the name of the definition or theorem you are using\n"
+"and `expr` is some mathematical expression."
 msgstr ""
 
-#: Game.Levels.DemoWorld.L01_HelloWorld
-msgid "This last message appears if the level is solved."
+#: Game.Levels.GroupDefinition.L04_mul_left_inv
+msgid "Left inverse"
 msgstr ""
 
-#: Game.Levels.DemoWorld.L01_HelloWorld
-msgid "This text is shown as first message when the level is played.\n"
-"You can insert hints in the proof below. They will appear in this side panel\n"
-"depending on the proof a user provides."
+#: Game.Levels.Basics.L02_inv_inv
+msgid "For every eleement $a$ in a group $G$, we have $(a^{-1})^{-1} = a$."
 msgstr ""
 
-#: Game.Levels.DemoWorld.L01_HelloWorld
-msgid "You should use `«{g}»` now."
+#: Game.Levels.GroupDefinition.L01_mul_one
+msgid "`mul_one` is a proof that `a * 1 = a`"
 msgstr ""
 
-#: Game.Levels.DemoWorld.L01_HelloWorld
-msgid "You can either start using `«{h}»` or `«{g}»`."
+#: Game.Levels.GroupDefinition.L01_mul_one
+#: Game.Levels.GroupDefinition.L02_one_mul
+msgid "Enter `rw [mul_one]` in the text box and press \"Execute\"."
 msgstr ""
 
-#: Game.Levels.DemoWorld
-msgid "This introduction is shown before one enters level 1 of the demo world. Use markdown."
+#: GameServer.RpcHandlers
+msgid "level completed with warnings… 🎭"
 msgstr ""
 
-#: Game.Levels.DemoWorld
-msgid "Demo World"
+#: Game.Levels.Basics.L04_unique_inverse
+msgid "`inv_eq_of_mul_eq_one (h : a * b = 1)` is the proof that `a⁻¹ = b`.\n"
+"\n"
+"This is the uniqueness of inverses."
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L02_one_mul
+msgid "Let $a$ be an element of $G$. Show that $1 * (a * 1) = a$."
+msgstr ""
+
+#: Game.Levels.Basics.L01_unique_identity
+msgid "Well done!"
+msgstr ""
+
+#: Game.Levels.Basics.L03_mul_right_inv
+msgid "We've seen that $a^{-1} * a = 1$. In this level, you'll prove that $a * a^{-1} = 1$.\n"
+"\n"
+"Below is a template proof. Replace the `sorry` in the editor pane with this template.\n"
+"To complete the proof, fill in the `sorry` placeholders.\n"
+"\n"
+"```\n"
+"calc\n"
+"  a * a⁻¹ = sorry   := by sorry\n"
+"  _ = 1         := by sorry\n"
+"```"
+msgstr ""
+
+#: Game.Levels.Basics.L03_mul_right_inv
+msgid "`mul_right_inv (a : G)` is the proof that `a * a⁻¹ = 1`.\n"
+"\n"
+"This is right inverse property"
+msgstr ""
+
+#: Game.Levels.Basics.L01_unique_identity
+msgid "`eq_one_of_self_mul_eq (b : G) h` is the proof of `b = 1` if `h` is the hypothesis\n"
+"`h :  ∀ (a : G), b * a = a`.\n"
+"\n"
+"This is uniqueness of (left) identity in a group."
+msgstr ""
+
+#: Game.Levels.Basics.L02_inv_inv
+msgid "Inverse of inverse"
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L04_mul_left_inv
+msgid "Try rewriting with `mul_left_inv`"
+msgstr ""
+
+#: Game.Levels.Basics.L04_unique_inverse
+msgid "In a previous level, you showed uniqueness of identity. Now we will show uniqueness of inverses.\n"
+"\n"
+"That is, you've prove that if $a * b = 1$ then $a^{-1} = b$.\n"
+"\n"
+"Below is a template proof. Replace the `sorry` in the editor pane with this template.\n"
+"To complete the proof, fill in the `sorry` placeholders.\n"
+"\n"
+"```\n"
+"calc\n"
+"  a⁻¹ = sorry   := by sorry\n"
+"  _ =  sorry    := by sorry\n"
+"  _ =  sorry    := by sorry\n"
+"  _ =  sorry    := by sorry\n"
+"  _ = b         := by sorry\n"
+"```"
+msgstr ""
+
+#: Game.Levels.Basics.L01_unique_identity
+msgid "Let $b$ be an element of a group $G$. Suppose for every $a$ in $G$, that\n"
+"$b * a = a$. Call this assumption $h$. Then $b = 1$."
+msgstr ""
+
+#: Game.Levels.Basics.L03_mul_right_inv
+#: Game.Levels.Basics.L04_unique_inverse
+msgid "Let $a$ be an element of a group $G$. Then $a * a^{-1} = 1$."
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L01_mul_one
+msgid "Great, you've just used the right identity property of groups. We'll learn the left identity property\n"
+"in the next level."
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L04_mul_left_inv
+msgid "Remember when Lean writes `x * y * z`, it means `(x * y) * z`. Now use an\n"
+"appropriate multiplicative identity rule"
+msgstr ""
+
+#: Game.Levels.Basics.L01_unique_identity
+msgid "`Template` for internal use"
+msgstr ""
+
+#: Game.Levels.Basics.L01_unique_identity
+msgid "`calc` is used to write a 'calculation-style' proof"
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L02_one_mul
+msgid "`one_mul` is a proof that `1 * a = a`"
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L03_mul_assoc
+msgid "Multiplicative associativity"
+msgstr ""
+
+#: Game.Levels.Basics
+msgid "Group Basics"
+msgstr ""
+
+#: Game.Levels.Basics.L01_unique_identity
+msgid "`Hole` for internal use"
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L03_mul_assoc
+msgid "You'll need several rewrites, which can be done all on one line."
+msgstr ""
+
+#: GameServer.RpcHandlers
+msgid "level completed! 🎉"
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L04_mul_left_inv
+msgid "Excellent. You've now seen all the defining properties of a group.\n"
+"Click \"Leave World\" below to leave the Group Definition world and move on to the\n"
+"next world."
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L01_mul_one
+msgid "Let $a$ be an element of $G$. Show that $a * 1 = a$."
 msgstr ""
 
 #: Game
-msgid "Game Template"
+msgid "# Welcome to this Lean example\n"
+"\n"
+"## Group theory\n"
+"\n"
+"This simple Lean game example explores ideas in group theory.\n"
+"\n"
+"Please click the larger blue disc on the right of this pane to start."
+msgstr ""
+
+#: Game
+msgid "LMS Education Day Lean Game Example"
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L02_one_mul
+msgid "Multiplicative identity on the left"
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L03_mul_assoc
+msgid "`mul_assoc` is a proof that `(a * b) * c = a * (b * c)`\n"
+"\n"
+"Note that Lean will write `(a * b) * c` as `a * b * c` to minimise the use of brackets."
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L01_mul_one
+msgid "Multiplicative identity"
+msgstr ""
+
+#: Game.Levels.GroupDefinition
+msgid "Group Definition"
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L02_one_mul
+msgid "In the previous level, we saw that $a * 1 = a$ for every $a$ in a group $G$. In this level, we\n"
+"introduce the property that $1 * a = a$, for every $a$ in $G$."
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L02_one_mul
+msgid "Enter `rw [mul_one]` or `rw [one_mul]` in the text box and press \"Execute\"."
+msgstr ""
+
+#: Game
+msgid "Developed by Gihan Marasingha using the Lean 4 game engine at HHU."
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L02_one_mul
+msgid "I asked you to perform rewrites on two separate lines. But these rewrites can be combined on one\n"
+"line as `rw [mul_one, one_mul]`.\n"
+"\n"
+"In the next level, we'll learn another property of groups."
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L03_mul_assoc
+msgid "Brackets can be shifted in a group. This property is called associativity. In Lean, `mul_assoc`\n"
+"is the theorem that $(a*b)*c = a*(b*c)$."
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L03_mul_assoc
+msgid "Let $a, b, c$ be elements of $G$. Show that $(a * b) * (b * c) = (a * (b * b)) * c$."
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L01_mul_one
+msgid "A group $G$ is a set together with an operation $*$ and a distinguished element $1$, not\n"
+"necessarily the same as the natural number $1$, that satisfies certain properties. We'll introduce\n"
+"these properties in the next few levels. The first property, called `mul_one` asserts that\n"
+"$a * 1 = a$.\n"
+"\n"
+"To complete this level, just enter `rw [mul_one]` in the box in the middle pane.\n"
+"\n"
+"*Note* `rw` is am abbreviation for the `rewrite` tactic. We use it to rewrite the target\n"
+"`a * 1 = a` to the target `a = a` and thereby complete the proof."
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L04_mul_left_inv
+msgid "Let $a, b, c$ be elements of $G$. Show that $(a^{-1} * (b^{-1} * b)) * a = 1 $."
+msgstr ""
+
+#: Game.Levels.Basics
+msgid "We introduce calculation-style proofs and use them to demonstrate some basic group properties.\n"
+"\n"
+"Click on \"Start\" below to begin."
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L03_mul_assoc
+msgid "Almost there. Just one more property!"
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L01_mul_one
+msgid "`rw` is used to rewrite the target or a hypothesis\n"
+"\n"
+"If `h` is the name of a theorem `rw [h]` rewrites the target using `h`. For example, if `h` is\n"
+"the theroem `a = b`, then `rw [h]` causes every instance of `a` in the target to be replaced with\n"
+"`b`."
+msgstr ""
+
+#: Game.Levels.GroupDefinition.L04_mul_left_inv
+msgid "The left inverse $a^{-1}$ of a group element $a$ satisfies the property that $a^{-1} * a = 1$.\n"
+"This property is `mul_left_inv`, the left multiplicative inverse.\n"
+"\n"
+"*Note* to enter `⁻¹` in Lean, type `\\-1`."
+msgstr ""
+
+#: Game.Levels.Basics.L04_unique_inverse
+msgid "Uniqueness of inverse"
+msgstr ""
+
+#: Game.Levels.Basics.L01_unique_identity
+msgid "Uniqueness of identity"
+msgstr ""
+
+#: Game.Levels.GroupDefinition
+msgid "In this world, we introduce the definition of a group.\n"
+"\n"
+"Click on \"Start\" below to begin."
+msgstr ""
+
+#: Game.Levels.Basics.L02_inv_inv
+msgid "`inv_inv (b : G) h` is the proof of `b = 1` if `h` is the hypothesis\n"
+"`h :  ∀ (a : G), b * a = a`.\n"
+"\n"
+"This is uniqueness of (left) identity in a group."
+msgstr ""
+
+#: Game.Levels.Basics.L02_inv_inv
+#: Game.Levels.Basics.L03_mul_right_inv
+#: Game.Levels.Basics.L04_unique_inverse
+msgid "Excellent!"
 msgstr ""

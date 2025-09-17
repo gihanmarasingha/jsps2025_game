@@ -1,11 +1,6 @@
-# Game Skeleton
+# JSPS 2025 Lean demonstration
 
-This is a template for creating a game with [lean4game](https://github.com/leanprover-community/lean4game/). It contains a single Level plus the files needed for a local development setup.
+This is a demonstration of the [lean4game](https://github.com/leanprover-community/lean4game/) engine.
 
-The documentation about how to use this template are at the [lean4game repository](https://github.com/leanprover-community/lean4game/):
-
-* [Creating a new game](https://github.com/leanprover-community/lean4game/blob/main/doc/create_game.md)
-  * [Updating an existing game](https://github.com/leanprover-community/lean4game/blob/main/doc/update_game.md)
-  * [Running a game locally](https://github.com/leanprover-community/lean4game/blob/main/doc/running_locally.md)
-
+This game consists introduces basic ideas in group theory.
 
